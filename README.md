@@ -24,7 +24,7 @@
 
 ## リンク
 
-- App Store：審査中のため、まだリンクはなし
+- App Store：https://apps.apple.com/jp/app/id6789760752
 
 ## 使用技術
 
